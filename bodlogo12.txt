@@ -1,0 +1,12 @@
+def check_palindromes(strings):
+    return [s == s[::-1] for s in strings]
+
+
+# Test Input
+input_list = ['palindrome', 'madamimadam', '', 'foot', 'eyes']
+
+# Output
+print("Input:")
+print(input_list)
+print("Output:")
+print(check_palindromes(input_list))
